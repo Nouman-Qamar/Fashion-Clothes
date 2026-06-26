@@ -1,8 +1,8 @@
-# Fashion Clothes — E-Commerce Storefront UI
+# Fashion Clothes  E-Commerce Storefront UI
 
-A multi-page fashion e-commerce front-end — home, category browsing (Men/Women/Children/Jewelry), cart, login, and signup — built with vanilla HTML, CSS, and JavaScript.
+A multi-page fashion e-commerce front-end  home, category browsing (Men/Women/Children/Jewelry), cart, login, and signup built with vanilla HTML, CSS, and JavaScript.
 
-🔗 **Live Demo:** https://nouman-qamar.github.io/Fashion-Clothes/
+🔗 **Live Demo:** https://nouman-qamar.github.io/Fashion-Clothes/#
 
 ## Pages
 - **Home** (`index.html`) — banners, featured products, category icons, blog/testimonials
